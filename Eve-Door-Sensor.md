@@ -38,4 +38,6 @@ The relevant parts of my `config.json` file are shown below.
 
 And this is the automation example from the Home app.
 
+![Automation Image](./images/automation.jpeg)
+
 
